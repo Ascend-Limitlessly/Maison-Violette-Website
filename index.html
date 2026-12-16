@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maison Violette</title>
+<meta name="claude:search" content="A luxury perfume brand website for Maison Violette, a French fragrance house, in a premium violet and gold style. Visitors browse a hero carousel, product tabs, a signature collection slider, reviews, journal stories and FAQs, and can add bottles to a bag. Similar to a high-end e-commerce landing page or Shopify fragrance theme. Designed by Ascend Limitlessly.">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head><body>
+
+<!-- sticky header that appears after hero -->
+<div class="bar" id="bar"><a href="#top" class="lg">Maison <i class="ser">Violette</i></a><nav><a href="#shop">Boutique</a><a href="#collection">Collection</a><a href="#journal">Journal</a><a href="#faq">FAQ</a></nav><button class="sbtn" aria-label="Search products"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button><button class="bag" aria-label="Bag"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg><b class="cnt">0</b></button></div>
+
+<!-- HERO -->
+<div class="hero-w" id="top">
+<section class="hero" id="hero" aria-roledescription="carousel">
+ <svg class="vel" id="vel" viewBox="0 0 1400 900" preserveAspectRatio="none" aria-hidden="true">
+  <filter id="vF" x="0" y="0" width="100%" height="100%"><feTurbulence id="turb" type="fractalNoise" baseFrequency="0.0022 0.0075" numOctaves="3" seed="7"/><feDiffuseLighting surfaceScale="38" lighting-color="#a873e6" id="lc"><feDistantLight azimuth="235" elevation="38"/></feDiffuseLighting></filter>
+  <rect width="1400" height="900" filter="url(#vF)"/>
+ </svg>
+ <div class="shade"></div>
+ <header class="top">
+  <a href="#top" class="logo"><span class="mono ser">V</span><span>Maison Violette<small>Parfum · Paris</small></span></a>
+  <ul><li><a href="#top">Accueil</a></li><li><a href="#shop">Boutique</a></li><li><a href="#story">À propos</a></li><li><a href="#journal">Histoires</a></li><li><a href="#contact">Contact</a></li></ul>
+  <div class="pill"><button class="sbtn" aria-label="Search products"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button><button class="bag" aria-label="Bag"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg><b class="cnt">0</b></button><button class="burger" id="burger" aria-label="Menu"><svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path d="M4 8h16M4 16h16"/></svg></button></div>
+ </header>
+ <div id="slides"></div>
+ <div class="ctrl"><button id="hPrev" aria-label="Previous slide">←</button><button id="hNext" aria-label="Next slide">→</button></div>
+ <div class="pc">
+  <div class="snap" id="pcs"></div>
+  <div class="nv"><button id="pcP" aria-label="Previous product">‹</button><span class="kick" id="pcI">1 / 3</span><button id="pcN" aria-label="Next product">›</button></div>
+ </div>
+ <div class="dots" id="dots"></div>
+</section>
+</div>
+<div class="menu" id="menu"><button id="mClose" aria-label="Close menu">×</button><a href="#top">Accueil</a><a href="#shop">Boutique</a><a href="#story">À propos</a><a href="#journal">Histoires</a><a href="#contact">Contact</a></div>
+
+<!-- MISSION -->
+<div class="wrap mission" id="story"><p id="mtext"></p><a href="#journal" class="btn-o rv">Notre histoire</a></div>
+
+<!-- PROMOS -->
+<div class="wrap promos" id="offers">
+ <article class="promo rv" style="background:linear-gradient(140deg,#7b4fb0,#3a1566)"><span class="glow"></span><div class="pb" style="transform:rotate(8deg)" data-b='{"shape":"rect","liq":["#c9a3f2","#4a1d80"],"cap":"gold","label":"Rose Céleste"}'></div><span class="sm">Joyeuse Saint-Valentin</span><h3>Best gifts for<b>your Valentine</b></h3><a class="btn" href="#shop">Explore now</a></article>
+ <article class="promo rv" style="background:linear-gradient(160deg,#ece1f9,#b79cd9);color:var(--plum)"><div class="pb" style="transform:rotate(-10deg)" data-b='{"shape":"oval","liq":["#f6efff","#9a6fd0"],"cap":"violet","label":"Brume Lilas"}'></div><span class="sm">Découvrez notre univers créatif</span><h3>50% off<b>Valentine’s Day</b></h3><a class="btn dk" href="#shop">Explore now</a></article>
+</div>
+
+<!-- MARQUEE -->
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
+
+<!-- SHOP -->
+<section class="wrap" id="shop">
+ <div class="tabs rv"><div role="tablist" id="tabs"><button role="tab" aria-selected="true" data-t="hot">What’s hot</button><button role="tab" aria-selected="false" data-t="new">New arrivals</button><button role="tab" aria-selected="false" data-t="best">Best sellers</button></div><a href="#collection" class="ul">Shop all products</a></div>
+ <div class="grid" id="grid"></div>
+ <p class="sample" style="margin-top:14px">Sample products and prices.</p>
+</section>
+
+<!-- FEATURES -->
+<section class="wrap"><div class="feat">
+ <div class="rv"><h2>Refined perfumery,<b>perfected</b></h2><p class="s">Composed in Grasse, finished in Paris. Every flacon is a quiet statement of craft.</p></div>
+ <div class="fcs" id="fcs"></div>
+</div></section>
+
+<!-- FEATURED -->
+<section class="wrap duo">
+ <div class="ph rv" data-b='{"shape":"facet","liq":["#e7d4ff","#7b4fb0"],"cap":"violet","label":"Violette","script":1}'></div>
+ <div class="ff rv"><h2>Featured <b>fragrance</b></h2>
+  <div class="ffi"><div class="im" data-b='{"shape":"round","liq":["#efe7fb","#b79cd9"],"cap":"silver","label":"Brume Lilas"}'></div>
+   <div><div class="kick">Eau de Parfum</div><div class="pn" style="font-size:22px">Brume Lilas</div><div class="pr" style="font-size:24px" id="szp">€165.00</div><div class="sz" id="sz"><button data-p="110">50 ml</button><button class="on" data-p="165">100 ml</button></div><p>Lilac, pear blossom and white musk over a soft cashmere wood base.</p><button class="btn dk" data-add="Brume Lilas">Add to bag</button></div></div>
+  <div class="big">violette</div></div>
+</section>
+
+<!-- RESTOCK -->
+<section class="wrap"><div class="rs" id="rs">
+ <div class="wd" id="rsw">violette</div>
+ <div class="sp" id="sp"><div class="bt" id="rsb" data-b='{"shape":"round","liq":["#efe6ff","#a77ddc"],"cap":"silver","label":"Iris Céleste"}'></div></div>
+ <div class="tx rv"><h2>Best seller product<b>now re-stock</b></h2><div class="notes"><span>Bergamot</span><span>Violet leaf</span><span>Amber</span><span>White musk</span><span>Orris</span></div></div>
+ <div class="mini rv"><div class="card" style="background:#fff;box-shadow:0 20px 40px rgba(40,10,70,.08)"><div class="tags"><span class="tag s">Promo</span></div><div class="im" style="height:200px;background:var(--soft)" data-b='{"w":90,"shape":"tall","liq":["#2a1145","#120624"],"cap":"black","label":"Noir"}'></div><div class="kick">Parfum</div><div class="pn">Velours Noir</div><div class="pr">€150.00</div><button class="add" data-add="Velours Noir" aria-label="Add Velours Noir">+</button></div></div>
+</div></section>
+
+<!-- COLLECTION -->
+<section class="coll" id="collection">
+ <div class="wrap"><h2 class="rv">Signature fragrance <b>collection</b></h2></div>
+ <div class="cs" id="cs" tabindex="0" aria-label="Signature collection"></div>
+ <div class="cinfo"><button class="round" id="cP" aria-label="Previous">←</button><div class="card" id="ci"></div><button class="round" id="cN" aria-label="Next">→</button></div>
+</section>
+
+<!-- REVIEWS -->
+<section class="wrap tst"><div class="wd" id="tw">what they<br>are saying</div><div class="tlist" id="tl"></div><p class="sample" style="position:absolute;bottom:0;left:clamp(16px,4vw,52px)">Sample reviews, replace with real customer reviews before launch.</p></section>
+
+<!-- JOURNAL -->
+<section class="wrap" id="journal"><h2 class="rv" style="font-size:clamp(32px,3.6vw,46px);font-weight:300;letter-spacing:-.02em;margin-bottom:30px">Le <b style="font-weight:500">journal</b></h2>
+<div class="jr">
+ <a class="jp big rv" href="#journal"><div class="art" style="background:radial-gradient(circle at 40% 35%,#c9a3f2,#4a1d80 70%)"><div style="left:50%;top:42%;transform:translate(-50%,-50%) rotate(-8deg)" data-b='{"w":360,"shape":"round","liq":["#f3e8ff","#b086e0"],"cap":"gold","label":"Rose Céleste"}'></div></div><span class="tg">Trends</span><div class="bt"><small>Jan 18, 2027</small><h3>The art of wearing fragrance: finding your signature scent</h3><span class="rd">Read the story →</span></div></a>
+ <div class="col">
+  <a class="jp rv" href="#journal"><div class="art" style="background:linear-gradient(135deg,#3a1566,#9a3f8f)"><div style="right:40px;top:30px;transform:rotate(12deg)" data-b='{"w":160,"shape":"rect","liq":["#f0b6d8","#8a2a6a"],"cap":"gold","label":"Rose Nuit"}'></div></div><span class="tg">Trends</span><div class="bt"><small>Jan 20, 2027</small><h3>How to make your fragrance last all day</h3><span class="rd">Read the story →</span></div></a>
+  <a class="jp rv" href="#journal"><div class="art" style="background:linear-gradient(135deg,#d9cfe6,#8d84a6)"><div style="right:50px;top:24px;transform:rotate(-8deg)" data-b='{"w":140,"shape":"tall","liq":["#f6e3b8","#cf9f55"],"cap":"black","label":"Ambre"}'></div></div><span class="tg">Guide</span><div class="bt"><small>Jan 19, 2027</small><h3>Inside the notes: top, heart and base compositions</h3><span class="rd">Read the story →</span></div></a>
+ </div>
+</div></section>
+
+<!-- FAQ -->
+<section class="wrap faq" id="faq"><h2 class="rv">Got questions?<b>We’ve got answers</b></h2><div id="qs"></div></section>
+
+<!-- INSTAGRAM -->
+<section class="wrap ig" id="ig"></section>
+
+<!-- FOOTER -->
+<div class="wrap"><footer id="contact">
+ <div class="fim" id="fim"></div>
+ <div class="fb">
+  <div class="fcol">
+   <div class="wl"><p>Join the waitlist to reserve <span class="ser" style="font-size:24px">Iris Céleste</span>.</p><form id="wf" novalidate><label for="em" class="sample" style="position:absolute;left:-9999px">Email</label><input id="em" type="email" placeholder="Your email"><button aria-label="Join">→</button></form><div class="msg" id="msg" aria-live="polite"></div></div>
+   <div><h3>Explore</h3><ul><li><a href="#shop">Shop</a></li><li><a href="#story">Philosophy</a></li><li><a href="#ig">Gallery</a></li><li><a href="#journal">Journal</a></li></ul></div>
+   <div><h3>Follow us</h3><ul><li>Instagram</li><li>Pinterest</li><li>Facebook</li></ul></div>
+   <div><h3>Contact us</h3><ul><li>bonjour@maisonviolette.fr</li><li>+33 1 42 00 00 00</li><li>Paris · Grasse</li></ul></div>
+  </div>
+  <div class="fw">violette<small class="ser">parfum</small></div>
+  <div class="fbar"><span>France (EUR €)</span><span>© 2027 Maison Violette. All rights reserved.</span><span class="cr">Design by <b>Ascend Limitlessly</b></span><div class="pays"><i>VISA</i><i>MC</i><i>PayPal</i><i>Apple Pay</i><i>G Pay</i></div></div>
+ </div>
+</footer></div>
+<div class="srch" id="srch" role="dialog" aria-modal="true" aria-label="Search products">
+ <div class="sbox">
+  <div class="sin"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><label for="sq" style="position:absolute;left:-9999px">Search products</label><input id="sq" type="search" placeholder="Search fragrances, notes or offers" autocomplete="off" spellcheck="false"><kbd>Esc</kbd><button class="sx" id="sx" aria-label="Close search">×</button></div>
+  <div class="ssug"><span>Try</span><button>Iris</button><button>Vanilla</button><button>Gold</button><button>Promo</button><button>Nouveau</button><button>Musk</button></div>
+  <div class="scount" id="scount" aria-live="polite"></div>
+  <div class="sres" id="sres" role="listbox"></div>
+ </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="assets/js/main.js"></script>
+</body></html>
